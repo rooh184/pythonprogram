@@ -1,0 +1,8 @@
+a=input("enter your frirst number:")
+b=input("enter your second number:")
+print(int(a)+int(b))
+print(int(a)-int(b))
+print(int(a)*int(b))
+print(int(a)/int(b))
+print(int(a)//int(b))
+print(int(a)%int(b))
